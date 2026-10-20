@@ -1,0 +1,19 @@
+.box-R {
+    background-color: red;
+    width: fit-content;
+}
+
+.box-B {
+    background-color: blue;
+    width: fit-content;
+}
+
+.box-T {
+    background-color: teal;
+    width: fit-content;
+}
+
+.box-P {
+    background-color: pink;
+    width: fit-content;
+}

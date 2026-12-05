@@ -1,6 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+<style>
+  .list-group-item {
+      background-color: #292421;
+      color: #F3EEE7;
+      border-color: #754C32;
+  }
+
+  .list-group-item:hover {
+      background-color: #754C32;
+      color: white;
+  }
+
+  .list-group-item.active,
+  .list-group-item:active {
+      background-color: #F46108;
+      border-color: #F46108;
+      color: white;
+  }
+
+  .theme-primary {
+      background-color: #F46108;
+      border-color: #F46108;
+      color: white;
+  }
+
+  .theme-primary:hover {
+      background-color: #754C32;
+      border-color: #754C32;
+      color: white;
+  }
+  .section1 {
+        background-color: #F3EEE7;
+        color: #292421;
+    }
+
+    /* SECTION 2 - FIND ME HERE */
+    .section2 {
+        background-color: #211C19;
+    }
+
+    /* SECTION 3 - SKILLS */
+    .section3 {
+        background-color: #211C19;
+        color: #F3EEE7;
+        padding: 40px;
+    }
+
+    .section3 h3 {
+        color: #F3EEE7;
+        margin-bottom: 25px;
+    }
+
+    .accordion-item {
+        background-color: #292421;
+        color: #F3EEE7;
+        border: 1px solid #754C32;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .accordion-header {
+        background-color: #292421;
+        color: #F3EEE7;
+        padding: 15px;
+        cursor: pointer;
+    }
+
+    .accordion-header:hover {
+        background-color: #754C32;
+    }
+
+    .accordion-body {
+        background-color: #F3EEE7;
+        color: #292421;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .accordion-body p {
+        color: #292421;
+    }
+
+    /* SECTION 4 - ACHIEVEMENTS */
+    .section4 {
+        background-color: #211C19;
+        padding: 40px;
+    }
+
+    .section4 h1 {
+        color: #F3EEE7 !important;
+        margin-bottom: 30px;
+    }
+
+    .section4 .card {
+        background-color: #F3EEE7;
+        color: #292421;
+        border: 1px solid #754C32;
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+
+    .section4 .card-title {
+        color: #292421;
+    }
+
+    .section4 .card-text {
+        color: #292421;
+    }
+</style>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal-Reksa</title>
@@ -10,7 +123,7 @@
 <body>
     
     <section class="section1">
-        <div class="container-fluid p-10" style="background-color: white;">
+        <div class="container-fluid p-10" style="background-color: #F3EEE7;">
             <div class="row">
                 <div class="col-3 d-flex justify-content-center">
                     <img src="/Personal - Reksa/P1010138.JPG" alt="" class="img-fluid rounded-circle object-fit-cover" style="height: 200px;width: 200px;">
@@ -27,7 +140,7 @@
 
     <div class="section2">
         <div class="container-fluid text-center d-flex flex-column justify-content-center" style="background-image:url('/Personal - Reksa/bromojomok.jpg'); background-size: cover; background-position: top center; background-repeat: no repeat; min-height: 500px; color:white;">
-            <div style="background-color: #30343da1;" >
+            <div style="background-color: rgba(33, 28, 25, 0.82); padding: 25px; border-radius: 10px;;" >
                 <h1 style="font-family: Georgia, 'Times New Roman', Times, serif">Find Me Here</h1>
                 <p style="font-family: Georgia, 'Times New Roman', Times, serif">Country: Indonesia | City: Depok</p>
                 <p>Indonesia is the world's largest archipelagic nation, comprising over 17,000 tropical islands rich in breathtaking landscapes and vibrant biodiversity. Celebrated for its extraordinary cultural mosaic, the country is home to hundreds of distinct ethnic groups, languages, and timeless traditions. From ancient heritage sites and pristine oceans to bustling modern metropolises, it offers an unforgettable blend of history and dynamic energy. Above all, Indonesia is defined by the warmth, resilience, and genuine hospitality of its people. Sharing my Indonesian roots shapes how I view innovation, global connections, and the power of diverse perspectives.</p>
@@ -50,7 +163,7 @@
         <h3 class="text-center" style="font-family: Georgia, 'Times New Roman', Times, serif;">Skills I Have</h3>
         <div class="accordion">
             <details class="accordion-item" name="accordionExample" open>
-              <summary class="accordion-header">
+              <summary class="accordion-header" style="font-family: Georgia, 'Times New Roman', Times, serif;">
                 Leadership 
                 <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
               </summary>
@@ -62,7 +175,7 @@
               </div>
             </details>
             <details class="accordion-item" name="accordionExample">
-              <summary class="accordion-header">
+              <summary class="accordion-header" style="font-family: Georgia, 'Times New Roman', Times, serif;">
                 Adaptability
                 <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
               </summary>
@@ -74,7 +187,7 @@
               </div>
             </details>
             <details class="accordion-item" name="accordionExample">
-              <summary class="accordion-header">
+              <summary class="accordion-header" style="font-family: Georgia, 'Times New Roman', Times, serif;">
                 Individualization
                 <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
               </summary>
@@ -88,7 +201,7 @@
         </div>
     </div>
 
-          <div class="section4 p-10" style="background-color: white;">
+          <div class="section4 p-10" style="background-color: #211C19;">
             <h1 class="text-center" style="font-family: Georgia, 'Times New Roman', Times, serif; color:rgba(0, 0, 0, 0.729);">Achievements</h1>
             <div class="row">
 
@@ -123,39 +236,53 @@
           </div>
         </div>
         
-        <div class="section5 p-10" style="background-color: black;">
-          <h1 class="text-center"style="font-family: Georgia, 'Times New Roman', Times, serif;color:rgba(0, 0, 0, 0.729)">University Plans</h1>
+        <div class="section5 p-10" style="background-color: #211C19;">
+          <h1 class="text-center"style="font-family: Georgia, 'Times New Roman', Times, serif;color:#F3EEE7">University Plans</h1>
           <div class="row">
             <div class="col-4">
               <div id="list-example" class="list-group">
                 <a class="list-group-item list-group-item-action" href="#list-item-1" style="font-family: Georgia, 'Times New Roman', Times, serif;">Universitas Indonesia</a>
                 <a class="list-group-item list-group-item-action" href="#list-item-2" style="font-family: Georgia, 'Times New Roman', Times, serif;">Universiti Malaya</a>
-                <a class="list-group-item list-group-item-action" href="#list-item-3" style="font-family: Georgia, 'Times New Roman', Times, serif;">Universitas Gajah Mada</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-3" style="font-family: Georgia, 'Times New Roman', Times, serif;">Universitas Gadjah Mada</a>
               </div>
             </div>
             <div class="col-8">
-              <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0" style="height: 400px;overflow-y: auto; background-color: white;border-radius: 5px;">
-                <h4 id="list-item-1" style="color:black;font-family: Georgia, 'Times New Roman', Times, serif;">Program Akunansi</h4>
+
+              <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0" style="height: 400px;overflow-y: auto; background-color: #F3EEE7;border-radius: 10px;padding: 15px;">
+                <h4 id="list-item-1" style="color:#292421;font-family: Georgia, 'Times New Roman', Times, serif;">Program Akunansi</h4>
                 <img src="ui.png" alt="" height="200px">
 
-                <p style="color: black">The Accounting Department at Universitas Indonesia is part of the Faculty of Economics and Business (FEB UI). Established in 1953/1954, the department focuses on developing students with strong accounting knowledge, professional skills, and ethical values. The programme covers several important areas, including financial accounting, management accounting, auditing, taxation, business analytics, and financial reporting. Students are expected to develop the ability to analyse financial information, understand business operations, and make responsible financial decisions. The undergraduate programme normally takes four years (eight semesters) to complete.</p>
-                <p style="color: black;">Graduates can pursue careers as professional accountants, financial analysts, auditors, tax consultants, and financial managers. The programme also prepares students to contribute to businesses and organisations at both national and international levels.</p>
+                <p style="color: #292421">The Accounting Department at Universitas Indonesia is part of the Faculty of Economics and Business (FEB UI). Established in 1953/1954, the department focuses on developing students with strong accounting knowledge, professional skills, and ethical values. The programme covers several important areas, including financial accounting, management accounting, auditing, taxation, business analytics, and financial reporting. Students are expected to develop the ability to analyse financial information, understand business operations, and make responsible financial decisions. The undergraduate programme normally takes four years (eight semesters) to complete.</p>
+                <p style="color: #292421;">Graduates can pursue careers as professional accountants, financial analysts, auditors, tax consultants, and financial managers. The programme also prepares students to contribute to businesses and organisations at both national and international levels.</p>
 
-                <h4 id="list-item-2" style="color:black;font-family: Georgia, 'Times New Roman', Times, serif;">Accounting Programme</h4>
+                <a href="https://feb.ui.ac.id/akuntansi/" target="_blank" rel="noopener noreferrer" class="btn-solid theme-primary" style="margin-bottom: 10px;">Universitas Indonesia</a>
+
+                <h4 id="list-item-2" style="color:#292421;font-family: Georgia, 'Times New Roman', Times, serif;">Accounting Programme</h4>
                 <img src="um.png" alt="" height="200px">
 
-                <p style="color:black;">The Bachelor in Accounting programme at Universiti Malaya is offered by the Faculty of Business and Economics. It aims to develop students with both theoretical knowledge and practical accounting skills. The programme covers financial accounting, auditing, taxation, financial reporting, and business management. Students also develop analytical abilities, leadership skills, and professional ethics to prepare them for the modern business environment. The programme consists of 128 credits and normally takes approximately three and a half years to complete, including industrial training.</p>
-                <p style="color: black;">Graduates can pursue careers in accounting firms, financial institutions, government organisations, and private companies. The programme is also recognised by the Malaysian Institute of Accountants (MIA), subject to the required practical experience, providing a pathway towards professional accounting qualifications.</p>
+                <p style="color:#292421;">The Bachelor in Accounting programme at Universiti Malaya is offered by the Faculty of Business and Economics. It aims to develop students with both theoretical knowledge and practical accounting skills. The programme covers financial accounting, auditing, taxation, financial reporting, and business management. Students also develop analytical abilities, leadership skills, and professional ethics to prepare them for the modern business environment. The programme consists of 128 credits and normally takes approximately three and a half years to complete, including industrial training.</p>
+                <p style="color: #292421;">Graduates can pursue careers in accounting firms, financial institutions, government organisations, and private companies. The programme is also recognised by the Malaysian Institute of Accountants (MIA), subject to the required practical experience, providing a pathway towards professional accounting qualifications.</p>
 
-                <h4 id="list-item-3" style="color:black;font-family: Georgia, 'Times New Roman', Times, serif">Program Akuntansi</h4>
+                <a href="https://study.um.edu.my/bachelor-in-accounting" target="_blank" rel="noopener noreferrer" class="btn-solid theme-primary" style="margin-bottom: 10px;">Universiti Malaya</a>
+
+                <h4 id="list-item-3" style="color:#292421;font-family: Georgia, 'Times New Roman', Times, serif">Program Akuntansi</h4>
                 <img src="ugm.jpeg" alt="" height="200px">
 
-                <p style="color:black">The Accounting Department at Universitas Gadjah Mada is part of the Faculty of Economics and Business (FEB UGM). The programme focuses on preparing students to understand financial systems and business operations through accounting principles and modern technology. Students learn about financial accounting, management accounting, auditing, taxation, public accounting, and accounting information systems. The curriculum also incorporates digital skills, including big data and data analytics, to prepare students for the changing demands of the business world. The undergraduate programme takes approximately four years (eight semesters) to complete.</p>
-                <p style="color: black;">Graduates have opportunities to work as public accountants, auditors, financial consultants, tax consultants, financial directors, and banking professionals. The knowledge gained can also be applied to entrepreneurship and managing businesses.</p>
+                <p style="color:#292421">The Accounting Department at Universitas Gadjah Mada is part of the Faculty of Economics and Business (FEB UGM). The programme focuses on preparing students to understand financial systems and business operations through accounting principles and modern technology. Students learn about financial accounting, management accounting, auditing, taxation, public accounting, and accounting information systems. The curriculum also incorporates digital skills, including big data and data analytics, to prepare students for the changing demands of the business world. The undergraduate programme takes approximately four years (eight semesters) to complete.</p>
+                <p style="color: #292421;">Graduates have opportunities to work as public accountants, auditors, financial consultants, tax consultants, financial directors, and banking professionals. The knowledge gained can also be applied to entrepreneurship and managing businesses.</p>
+
+                <a href="https://ugm.ac.id/id/prodi/akuntansi/" target="_blank" rel="noopener noreferrer" class="btn-solid theme-primary" style="margin-bottom: 10px;">Universitas Gadjah Mada</a>
 
               </div>
             </div>
           </div>
         </div>
+
+        <footer style="background-color: #F46108; padding: 3px;">
+          <p class="text-center fg-white mb-0">
+            &copy; 2026 Reksa. All Rights Reserved.
+          </p>
+
+        </footer>
 </body>
 </html>
